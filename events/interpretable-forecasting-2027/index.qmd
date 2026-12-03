@@ -81,5 +81,7 @@ Bring a laptop to take part in the exercises. We’ll circulate installation and
 
 The workshop takes place at the University of Bristol’s School of Mathematics. See the [Fry Building venue and accessibility information](https://www.bristol.ac.uk/maths/fry-building/).
 
+![The Fry Building courtyard, University of Bristol.](../../assets/fry-courtyard-art.jpg){fig-alt="A white geometric screen covers the glass atrium beside the Fry Building’s stone courtyard walls." width="100%"}
+
 Organised by Matteo Fasiolo and Miquel Perello Nieto, with support from an EPSRC Impact Acceleration Account award and in partnership with Électricité de France (EDF) SA. For workshop enquiries, email [matteo.fasiolo@bristol.ac.uk](mailto:matteo.fasiolo@bristol.ac.uk).
 ::::
