@@ -1,0 +1,14 @@
+---
+title: Events
+description: Workshops and events from SmoothForge at the University of Bristol.
+---
+
+::: {.software-feature}
+[Wednesday 24 March 2027 · Bristol]{.eyebrow}
+
+## Interpretable Forecasting in Python and R
+
+A free, hands-on workshop on generalised additive models, the `pymgcv` package and industrial forecasting. It takes place at the Fry Building the day after Risk and Resilience Day.
+
+[Workshop details](interpretable-forecasting-2027/index.qmd){.btn .btn-smoothforge}
+:::

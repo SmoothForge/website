@@ -1,0 +1,48 @@
+---
+pagetitle: SmoothForge | Interpretable statistical modelling
+description: A University of Bristol research group developing generalised additive models and open-source tools for electricity forecasting and beyond.
+page-layout: full
+---
+
+:::: {.home-hero}
+::: {.hero-copy}
+[University of Bristol · Statistical Science]{.eyebrow}
+
+# Interpretable models for complex data
+
+We develop generalised additive models and open-source R and Python tools, with a focus on forecasting electricity demand and generation.
+
+::: {.site-actions}
+[Explore our research](research.qmd){.btn .btn-smoothforge}
+[Browse the software](software.qmd){.btn .btn-outline-smoothforge}
+:::
+:::
+
+::: {.forecast-card}
+[Probabilistic forecasting]{.eyebrow}
+
+## A day of electricity demand
+
+![](assets/electricity-forecast.png){fig-alt="The illustrative median forecast rises in the morning and peaks in the evening. The prediction interval widens around the evening peak."}
+
+::: {.forecast-legend}
+[Median forecast]{.legend-line} [80% prediction interval]{.legend-band}
+:::
+
+::: {.forecast-caption}
+Synthetic example.
+:::
+:::
+::::
+
+:::: {.event-feature}
+::: {.event-feature-copy}
+[Workshop · 24 March 2027]{.eyebrow}
+
+## Interpretable Forecasting in Python and R
+
+Stay in Bristol after Risk and Resilience Day for a hands-on workshop on generalised additive models and electricity forecasting. Free to attend, with registration required.
+:::
+
+[See the workshop](events/interpretable-forecasting-2027/index.qmd){.btn .btn-inverse}
+::::

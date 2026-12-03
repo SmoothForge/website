@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - research.qmd
+    - software.qmd
+    - people.qmd
+    - events/index.qmd
+    - events/interpretable-forecasting-2027/index.qmd
+
+website:
+  title: SmoothForge
+  description: Interpretable statistical modelling and open-source software at the University of Bristol.
+  search: false
+  navbar:
+    background: light
+    collapse-below: md
+    left:
+      - text: Research
+        href: research.qmd
+      - text: Software
+        href: software.qmd
+      - text: People
+        href: people.qmd
+      - text: Events
+        href: events/index.qmd
+    right:
+      - text: GitHub
+        href: https://github.com/SmoothForge
+  page-footer:
+    left: SmoothForge · University of Bristol
+    right:
+      - text: Contact
+        href: people.qmd#contact
+      - text: GitHub
+        href: https://github.com/SmoothForge
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    anchor-sections: false
+
+lang: en-GB

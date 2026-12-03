@@ -1,0 +1,85 @@
+---
+pagetitle: Interpretable Forecasting in Python and R | SmoothForge
+description: A free, hands-on workshop on generalised additive models and electricity forecasting at the University of Bristol on 24 March 2027, the day after Risk and Resilience Day.
+page-layout: full
+---
+
+:::: {.workshop-hero}
+::: {.workshop-intro}
+[Workshop · The day after Risk and Resilience Day]{.eyebrow}
+
+# Interpretable Forecasting in Python and R
+
+Generalised additive models for electricity forecasting, with hands-on exercises in Python and examples from industry.
+
+[View programme](#programme){.btn .btn-inverse}
+:::
+
+::: {.workshop-facts}
+**Wednesday 24 March 2027**
+
+10:00–16:30 · Check-in and coffee from 09:30
+
+**Fry Building, University of Bristol**
+
+Woodland Road, Bristol BS8 1UG
+
+**Free · Registration required**
+
+Places are limited. Registration link coming soon.
+:::
+::::
+
+:::: {.workshop-body}
+::: {.risk-day-note}
+## Coming to Risk and Resilience Day?
+
+Stay for another day in the same building and see how interpretable models can help quantify uncertainty in electricity forecasts. [Risk and Resilience Day](https://www.riskday.co.uk/) takes place on Tuesday 23 March 2027.
+:::
+
+## What you’ll learn
+
+- Recognise when generalised additive models (GAMs) are a good choice and where other statistical or machine-learning methods may be better suited.
+- Fit, visualise and interpret GAMs in Python using `pymgcv`, an interface to R’s `mgcv` package. The workshop will introduce a new stable release of `pymgcv`.
+- Build and evaluate point and probabilistic forecasts, including predictive quantiles with quantile GAMs.
+- Explore how GAMs are used for electricity demand and generation, and see applications beyond the energy sector.
+
+## Programme {#programme}
+
+::: {.schedule}
+09:30–10:00
+:   **Registration and coffee**
+
+10:00–12:00
+:   **Interpretable modelling with GAMs**\
+    An introduction to GAMs and how they compare with other methods, followed by a live demonstration and practice fitting, visualising and interpreting GAMs and quantile GAMs in Python.
+
+12:00–13:00
+:   **Lunch**
+
+13:00–14:30
+:   **Industrial applications and case studies**\
+    Electricity demand and generation forecasting, applications beyond energy, and recent developments in modelling and forecasting.
+
+14:30–15:00
+:   **Coffee and networking**
+
+15:00–16:30
+:   **Practical forecasting and future developments**\
+    Build, evaluate and interpret a forecasting model from start to finish, then discuss priorities for future development and how to contribute.
+:::
+
+## Who should attend
+
+The workshop is for analysts, data scientists and researchers in industry and academia. You can attend without prior experience of GAMs. Familiarity with Python or R and with statistical or machine-learning approaches to forecasting will help with the practical sessions.
+
+## What to bring
+
+Bring a laptop to take part in the exercises. We’ll circulate installation and setup instructions before the workshop. You can also explore the [pymgcv documentation](https://smoothforge.github.io/pymgcv/).
+
+## Venue and organisers
+
+The workshop takes place at the University of Bristol’s School of Mathematics. See the [Fry Building venue and accessibility information](https://www.bristol.ac.uk/maths/fry-building/).
+
+Organised by Matteo Fasiolo and Miquel Perello Nieto, with support from an EPSRC Impact Acceleration Account award and in partnership with Électricité de France (EDF) SA. For workshop enquiries, email [matteo.fasiolo@bristol.ac.uk](mailto:matteo.fasiolo@bristol.ac.uk).
+::::

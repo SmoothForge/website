@@ -1,0 +1,26 @@
+---
+title: People
+description: The people and collaborations behind SmoothForge at the University of Bristol.
+---
+
+::: {.page-intro}
+SmoothForge is based in the University of Bristol’s School of Mathematics. We work with academic and industry collaborators on statistical methods, software and electricity forecasting.
+:::
+
+## Matteo Fasiolo
+
+Matteo is Associate Professor in Statistical Science. His research focuses on generalised additive models and their application to electricity demand forecasting, including joint work with EDF R&D. [University profile](https://research-information.bris.ac.uk/en/persons/matteo-fasiolo/) · [Personal website](https://mfasiolo.github.io/)
+
+## Doctoral research
+
+- **Aindrila Garai** works on energy forecasting using scalable additive models, supervised by Matteo Fasiolo and Yannig Goude. [Bristol–EDF case study](https://www.bristol.ac.uk/maths/working-in-partnership/case-studies/edf/)
+- **Xinyue Guan** works on dynamic covariance matrix models for energy forecasting, supervised by Matteo Fasiolo and Haeran Cho. [COMPASS student profiles](https://compass.blogs.bristol.ac.uk/students/)
+- **Xuan Zhan** is a doctoral researcher supervised by Matteo Fasiolo. [Matteo’s supervision list](https://mfasiolo.github.io/)
+
+## Alumni and collaborators
+
+Former doctoral researchers include Euan Enticott and Ben Griffiths, whose work with Bristol and EDF has addressed probabilistic electricity forecasting and scalable additive models. For more on current and former students, see [Matteo’s supervision list](https://mfasiolo.github.io/) and the [Bristol–EDF case study](https://www.bristol.ac.uk/maths/working-in-partnership/case-studies/edf/).
+
+## Contact {#contact}
+
+For research collaborations, industry projects or short courses on GAMs, email [matteo.fasiolo@bristol.ac.uk](mailto:matteo.fasiolo@bristol.ac.uk).

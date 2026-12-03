@@ -1,0 +1,34 @@
+---
+title: Research
+description: Generalised additive models, probabilistic forecasting and electricity systems.
+---
+
+::: {.page-intro}
+We develop statistical methods that help people understand what drives a forecast and quantify how uncertain it is. Much of our work focuses on electricity systems, where forecasts inform decisions about demand, generation and network operation.
+:::
+
+## Generalised additive models
+
+Generalised additive models (GAMs) combine smooth effects on a model’s predictor scale. In electricity forecasting, a GAM can represent nonlinear effects of temperature and time of day while letting us inspect each contribution separately. Our work develops ways to estimate, visualise and interpret these models and makes them available through [open-source software](software.qmd).
+
+## Probabilistic electricity forecasting
+
+A point forecast gives one estimate of tomorrow’s demand. Predictive quantiles also tell us how high or low demand might be, which matters when preparing for peaks. Our research covers forecasts that adapt as electricity use changes, and models that account for dependence between regions.
+
+We work with EDF R&D on statistical methods and software for industrial forecasting. [Read about the Bristol–EDF collaboration](https://www.bristol.ac.uk/maths/working-in-partnership/case-studies/edf/).
+
+## Selected publications
+
+::: {.publication-list}
+### [Additive covariance matrix models](https://research-information.bris.ac.uk/en/publications/additive-covariance-matrix-models-modeling-regional-electricity-n/)
+
+Gioia, Fasiolo, Browell and Bellio (2025). Models the joint distribution of electricity net demand across Great Britain’s 14 network regions.
+
+### [Adaptive probabilistic forecasting of electricity net load](https://research-information.bris.ac.uk/en/publications/adaptive-probabilistic-forecasting-of-electricity-net-load/)
+
+de Vilmarest, Browell, Fasiolo, Goude and Wintenberger (2024). Develops point and probabilistic forecasts that adapt to changes in demand and supply.
+
+### [Fast calibrated additive quantile regression](https://research-information.bris.ac.uk/en/publications/fast-calibrated-additive-quantile-regression/)
+
+Fasiolo, Wood, Goude, Nedellec and Zaffran (2021). Develops a practical way to fit additive quantile models, motivated by electricity load forecasting.
+:::

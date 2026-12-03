@@ -1,0 +1,45 @@
+---
+title: Software
+description: Open-source R and Python tools for generalised additive modelling and forecasting.
+---
+
+::: {.page-intro}
+Our open-source tools support fitting, visualising and interpreting generalised additive models, from exploratory analysis to probabilistic forecasting.
+:::
+
+::: {.software-feature}
+[Python]{.eyebrow}
+
+## pymgcv
+
+Fit generalised additive models in Python through an interface to R’s `mgcv` package. The documentation covers installation, model fitting and examples.
+
+::: {.site-actions}
+[Read the pymgcv documentation](https://smoothforge.github.io/pymgcv/){.btn .btn-smoothforge}
+[View the repository](https://github.com/SmoothForge/pymgcv){.btn .btn-outline-smoothforge}
+:::
+:::
+
+## R packages
+
+::: {.package-list}
+### mgcViz
+
+Visualise fitted GAMs, explore model effects and check model fit. [Documentation](https://mfasiolo.github.io/mgcViz/) · [Code](https://github.com/mfasiolo/mgcViz)
+
+### qgam
+
+Fit additive quantile regression models for outcomes such as low and high electricity demand. [Documentation](https://mfasiolo.github.io/qgam/) · [Code](https://github.com/mfasiolo/qgam)
+
+### gamFactory
+
+Build custom GAM terms in `mgcv`, including nested smooth effects. [Code](https://github.com/mfasiolo/gamFactory)
+
+### gamstackr
+
+Combine probabilistic forecasts using smooth model stacking. [Code](https://github.com/eenticott/gamstackr)
+
+### SCM
+
+Model covariance matrices that change smoothly with predictors. [Code](https://github.com/VinGioia90/SCM)
+:::
