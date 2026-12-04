@@ -37,6 +37,14 @@ Places are limited. Register [here](https://www.tickettailor.com/events/universi
 Stay for another day in the same building and see how interpretable models can help quantify uncertainty in electricity forecasts. [Risk and Resilience Day](https://www.riskday.co.uk/) takes place on Tuesday 23 March 2027.
 :::
 
+## Overview
+
+Generalised additive models (GAMs) combine the flexibility needed to capture complex, nonlinear patterns with the interpretability required by decision-makers in high-stakes applications. In particular, their additive structure makes it possible to understand how individual predictors influence model predictions. GAMs offer an attractive alternative to black-box machine-learning models, particularly when understanding, validating and communicating the drivers of predictions is as important as predictive accuracy. This combination of flexibility and interpretability has made GAMs popular modelling and forecasting tools in areas such as energy, environmental science, finance and healthcare.
+
+The first aim of the workshop is to provide an introduction to interpretable modelling with GAMs, with a particular focus on time series forecasting in the electricity industry. The workshop will cover the fundamentals of GAM modelling, alongside an overview of state-of-the-art methods and their industrial applications.
+
+Despite the maturity of GAM modelling tools in R, their availability in Python has historically been more limited, creating a barrier to adoption in organisations whose data science and forecasting workflows are primarily Python-based. This motivates the second aim of the workshop: to introduce the new stable release of `pymgcv`, an open-source Python package that provides direct access to the widely used `mgcv` R package for GAM modelling. The package will be presented through live demonstrations, hands-on activities and real-world applications, including probabilistic forecasting using quantile GAMs (QGAMs), which enable the estimation of predictive quantiles without specifying a full conditional probability distribution.
+
 ## What you’ll learn
 
 - Recognise when generalised additive models (GAMs) are a good choice and where other statistical or machine-learning methods may be better suited.
