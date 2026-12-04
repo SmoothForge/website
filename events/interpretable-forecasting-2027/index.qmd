@@ -12,7 +12,7 @@ page-layout: full
 
 Generalised additive models for electricity forecasting, with hands-on exercises in Python and examples from industry.
 
-[View programme](#programme){.btn .btn-inverse}
+[View programme](#programme){.btn .btn-accent}
 :::
 
 ::: {.workshop-facts}
@@ -26,7 +26,7 @@ Woodland Road, Bristol BS8 1UG
 
 **Free · Registration required**
 
-Places are limited. Registration link coming soon.
+Places are limited. Register [here](https://www.tickettailor.com/events/universityofbristol15/2568494).
 :::
 ::::
 

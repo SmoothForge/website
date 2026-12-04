@@ -21,16 +21,12 @@ We develop generalised additive models and open-source R and Python tools, with 
 ::: {.forecast-card}
 [Probabilistic forecasting]{.eyebrow}
 
-## A day of electricity demand
+## A three-day electricity demand forecast
 
-![](assets/electricity-forecast.png){fig-alt="The illustrative median forecast rises in the morning and peaks in the evening. The prediction interval widens around the evening peak."}
-
-::: {.forecast-legend}
-[Median forecast]{.legend-line} [80% prediction interval]{.legend-band}
-:::
+![](assets/electricity-forecast.png){fig-alt="Simulated electricity demand peaks in the morning and again in the evening on each of three days. The paths spread farther apart as the forecast horizon increases."}
 
 ::: {.forecast-caption}
-Synthetic example.
+Each line is one of 50 simulated demand forecasts.
 :::
 :::
 ::::
@@ -44,5 +40,5 @@ Synthetic example.
 Stay in Bristol after Risk and Resilience Day for a hands-on workshop on generalised additive models and electricity forecasting. Free to attend, with registration required.
 :::
 
-[See the workshop](events/interpretable-forecasting-2027/index.qmd){.btn .btn-inverse}
+[See the workshop](events/interpretable-forecasting-2027/index.qmd){.btn .btn-accent}
 ::::
